@@ -54,12 +54,12 @@ I actively contribute to **open source**, particularly within the **CNCF/Kuberne
 
 ### Experience
 
-**LFX Mentee - CNCF Kubernetes**  
-*September 2026 – Present (Remote)*
+**LFX Mentee · CNCF / Kubernetes**  
+*September 15 – November 15, 2026 · Remote*
 
-- Selected as an LFX Mentee in the CNCF/Kubernetes ecosystem, contributing to the Node Readiness Controller project.
-- Building a **Headlamp plugin for Node Readiness Controller (NRC)** to visualize cluster-level `NodeReadinessRule` resources and node readiness evaluation status through an intuitive Kubernetes dashboard.
-- Developing Kubernetes custom resource integrations and resource views to improve cluster observability and help users inspect readiness rules, evaluation results, and node scheduling readiness.
+- Built the [Node Readiness Controller plugin for Headlamp](https://github.com/headlamp-k8s/plugins/tree/main/node-readiness-controller) so cluster operators can trace a node’s `NoSchedule` taint to the readiness rule and condition behind it.
+- Added a dry-run view that shows which nodes a rule would affect and which taints it would apply.
+- Used Kubernetes Lease renewals to show controller health alongside rule evaluation results, helping operators see when the controller last reported in.
 
 **Full Stack Developer Intern - Neural Network Labs**  
 *May 2025 – Aug 2025 (Remote)*
