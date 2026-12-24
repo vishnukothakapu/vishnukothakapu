@@ -1,13 +1,10 @@
 <h1 align="center">Hi, I'm Vishnu Kiran Kothakapu</h1>
-<img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/3dc69bdd-a027-41e9-8b4e-23972897aeaf" />
+<!-- <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/3dc69bdd-a027-41e9-8b4e-23972897aeaf" />
 
 <p align="center">
   <b>Full Stack Engineer • Cloud/DevOps • Open Source Contributor </b>
-</p>
+</p> -->
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vishnukothakapu&label=Profile%20Views&color=0e75b6&style=flat" alt="vishnukothakapu" />
-</p>
 
 <p align="center">
   <a href="https://github.com/vishnukothakapu/merge-cafe">
@@ -15,6 +12,9 @@
   </a>
   <br />
   <sub>☕ Powered by <a href="https://github.com/marketplace/actions/merge-cafe">Merge Café</a> - a living pixel-art café for GitHub profiles</sub>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vishnukothakapu&label=Profile%20Views&color=0e75b6&style=flat" alt="vishnukothakapu" />
 </p>
 
 ---
