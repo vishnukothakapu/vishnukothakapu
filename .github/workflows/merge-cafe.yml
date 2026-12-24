@@ -1,0 +1,36 @@
+name: Merge Café
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merge-cafe
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vishnukothakapu/merge-cafe@v1.0.0
+        id: cafe
+        with:
+          username: ${{ github.repository_owner }}
+          theme: midnight
+          pet: cat
+          visitors: true
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit updated café
+        if: steps.cafe.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add merge-cafe.svg .merge-cafe/state.json
+          git commit -m "chore(merge-cafe): update café scene"
+          git pull --rebase || true
+          git push
