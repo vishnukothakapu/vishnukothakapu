@@ -9,6 +9,14 @@
   <img src="https://komarev.com/ghpvc/?username=vishnukothakapu&label=Profile%20Views&color=0e75b6&style=flat" alt="vishnukothakapu" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/vishnukothakapu/merge-cafe">
+    <img src="./merge-cafe.svg" alt="Vishnu's Merge Café - animated pixel-art café powered by GitHub activity" width="880" />
+  </a>
+  <br />
+  <sub>☕ Powered by <a href="https://github.com/marketplace/actions/merge-cafe">Merge Café</a> - a living pixel-art café for GitHub profiles</sub>
+</p>
+
 ---
 I build distributed systems, cloud-native infrastructure, and developer tooling, with a strong focus on open-source engineering.
 
@@ -157,4 +165,3 @@ worker utilization, and failure rates enabling proactive production monitoring a
 - 💼 LinkedIn: <a href="https://linkedin.com/in/kothakapuvishnukiran">kothakapuvishnukiran</a>  
 - 📧 Email: <a href="mailto:kothakapuvishnukiran@gmail.com">kothakapuvishnukiran@gmail.com</a>  
 - 💻 GitHub: <a href="https://github.com/vishnukothakapu">vishnukothakapu</a>
-
