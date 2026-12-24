@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "username": "vishnukothakapu",
+  "lastUpdated": "2026-12-24T05:05:32.884Z",
+  "lastActivityAt": "2026-12-24T05:05:32.884Z",
+  "lastState": "CELEBRATING",
+  "achievements": [
+    {
+      "id": "first_external_pr",
+      "unlockedAt": "2026-12-24T05:05:32.884Z",
+      "source": "historical"
+    },
+    {
+      "id": "first_release",
+      "unlockedAt": "2026-12-24T05:05:32.884Z",
+      "source": "historical"
+    },
+    {
+      "id": "stars_10",
+      "unlockedAt": "2026-12-24T05:05:32.884Z",
+      "source": "historical"
+    },
+    {
+      "id": "stars_50",
+      "unlockedAt": "2026-12-24T05:05:32.884Z",
+      "source": "historical"
+    },
+    {
+      "id": "multi_org_contributor",
+      "unlockedAt": "2026-12-24T05:05:32.884Z",
+      "source": "historical"
+    }
+  ],
+  "frequentCollaborators": {
+    "kubernetes-sigs": 1,
+    "nirmata": 1,
+    "kubeflow": 1
+  },
+  "metrics": {
+    "peakStars": 55,
+    "totalMergedPrsSeen": 0,
+    "totalReleasesSeen": 2,
+    "dailyBaselineHistory": [
+      7
+    ]
+  }
+}
