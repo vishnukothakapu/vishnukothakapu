@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "username": "vishnukothakapu",
-  "lastUpdated": "2026-12-30T19:41:53.409Z",
-  "lastActivityAt": "2026-12-30T19:41:53.409Z",
-  "lastState": "CELEBRATING",
+  "lastUpdated": "2026-12-31T19:57:55.246Z",
+  "lastActivityAt": "2026-12-31T19:57:55.246Z",
+  "lastState": "COLLABORATING",
   "achievements": [
     {
       "id": "first_external_pr",
@@ -45,9 +45,9 @@
     "kubernetes-sigs": 1,
     "nirmata": 1,
     "kubeflow": 1,
-    "aditya30ag": 5,
-    "anushreebasics": 5,
-    "asutosh-1234": 5
+    "aditya30ag": 6,
+    "anushreebasics": 6,
+    "asutosh-1234": 6
   },
   "metrics": {
     "peakStars": 63,
@@ -60,7 +60,8 @@
       0,
       7,
       0,
-      0
+      0,
+      4
     ]
   }
 }
